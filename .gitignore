@@ -42,3 +42,6 @@ workspace/
 /presentation/video/media/*
 !/presentation/video/media/.gitkeep
 /presentation/slides.build.html
+
+# готовые ролики велики для репозитория, собираются командой из presentation/video/README.md
+/presentation/video/*.mp4

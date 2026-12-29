@@ -28,6 +28,7 @@ function track(id, k) { // k: {rate, dur, samples:[{size,off,key,d}], video?, de
 }
 
 window.build = async () => {
+  await document.fonts.load("600 52px 'IBM Plex Sans'", "TRACE Автор");
   const introFile = await media("intro"), voices = []; for (const p of PARTS.slice(1)) { const b = await media("voice_" + p.id); if (b) voices.push([p, b]); }
   const v = {rate: 90000, video: true, samples: [], chunks: []}, a = {rate: SR, samples: [], chunks: []}, take = k => (c, m) => { if (m?.decoderConfig?.description) k.desc = new Uint8Array(m.decoderConfig.description.slice?.(0) ?? m.decoderConfig.description); const d = new Uint8Array(c.byteLength); c.copyTo(d); if (k.last >= c.timestamp) throw new Error("кадры не по порядку"); k.last = c.timestamp; k.chunks.push(d); k.samples.push({size: d.length, key: c.type === "key", d: k.video ? 3000 : 1024, t: c.timestamp}); };
   let fail; const venc = new VideoEncoder({output: take(v), error: e => fail = e}); venc.configure({codec: "avc1.640028", width: W, height: H, bitrate: 7e6, framerate: FPS, avc: {format: "avc"}});
