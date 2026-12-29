@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRACE Lite: от операций — к выявлению рисков</title>
+<meta name="description" content="TRACE Lite находит подозрительные связи в банковских операциях, показывает возможные маршруты средств и ведёт расследование до отчёта.">
+<meta property="og:title" content="TRACE Lite: от операций — к выявлению рисков"><meta property="og:description" content="Презентация и рабочее демо в браузере. QUATATHON 2026."><meta property="og:type" content="website"><meta property="og:image" content="https://rrakhatius-glitch.github.io/trace-lite/img/overview.jpg">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/ibm-plex-sans-cyrillic-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="type.css">
+<style>
+:root{--ground:#f3f1ea;--sheet:#fcfbf7;--ink:#1c2521;--soft:#59665f;--line:#d6d3c7;--green:#1d4d3e;--deep:#132f26;--dline:#33564a;--dsoft:#a7bab0;--high:#96283a;--pad:clamp(1.25rem,5vw,5rem);--gap:clamp(4rem,8vw,7rem)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1rem}body{margin:0;background:var(--ground);color:var(--ink);font-size:1.0625rem;line-height:1.55}
+h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0}ul,ol{padding:0;list-style:none}img,svg{display:block;max-width:100%}img{height:auto}a{color:var(--green);text-underline-offset:.2em}:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.wrap{max-width:82rem;margin:0 auto;padding:0 var(--pad)}main>section{padding:var(--gap) 0}.deep{background:var(--deep);color:#f3f1ea}.deep a{color:inherit}
+h2{font-size:clamp(1.75rem,3.4vw,2.75rem);line-height:1.14;letter-spacing:-.02em;max-width:24ch;text-wrap:balance}h3{font-size:1.1875rem;line-height:1.3}.lead{font-size:1.1875rem;line-height:1.5;color:var(--soft);max-width:62ch;margin-top:1rem}.deep .lead{color:var(--dsoft)}
+.shot{border:1px solid #b9beb2;border-radius:6px;overflow:hidden;background:var(--sheet)}.deep .shot{border-color:var(--dline)}figcaption{color:var(--soft);font-size:.9375rem;margin-top:.7rem}
+.go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}.go a{display:inline-block;padding:.8rem 1.35rem;border-radius:4px;border:1px solid var(--dline);text-decoration:none;font-weight:600}.go a:first-child{background:#f3f1ea;color:var(--deep);border-color:#f3f1ea}.go a:hover{border-color:#f3f1ea}.go a:first-child:hover{background:#fff}
+
+.hero{overflow:hidden;padding:0!important}.hero .wrap{display:grid;grid-template-columns:minmax(0,30rem) minmax(0,1fr);gap:clamp(2rem,4vw,4rem);align-items:center;min-height:min(46rem,96vh);padding-top:3.5rem;padding-bottom:3.5rem}
+.hero .logo{width:4.75rem;fill:none}.logo .r{stroke:#5f8073;stroke-width:1.3}.logo .m{stroke:#f3f1ea;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.hero h1{font-size:clamp(3.25rem,7vw,5.5rem);line-height:1;letter-spacing:-.035em;margin-top:1.75rem}.hero .sub{font-size:clamp(1.25rem,2.2vw,1.75rem);line-height:1.25;font-weight:500;margin-top:1rem}.hero .shot{width:min(70rem,78vw)}.hero small{display:block;margin-top:2rem;color:var(--dsoft);font-size:.9375rem}
+
+.case{display:grid;grid-template-columns:minmax(0,24rem) minmax(0,1fr);gap:clamp(2rem,4vw,4rem);margin-top:3rem}.case table{width:100%;border-collapse:collapse;margin-top:.75rem;font-size:1rem;font-variant-numeric:tabular-nums}.case td{padding:.85rem .5rem .85rem 0;border-bottom:1px solid var(--line);white-space:nowrap}.case td:last-child{text-align:right;font-weight:600;padding-right:0}.case .note{margin-top:.8rem;color:var(--soft)}.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:1.25rem 1.25rem .5rem;margin-top:1rem;overflow-x:auto}
+.train{width:100%;min-width:34rem}.train text{font-family:var(--id);font-size:12px;fill:var(--ink)}.train .axis text,.train .sum{font-family:var(--text);font-size:13.5px;fill:var(--soft)}.train .sum{fill:var(--ink);font-weight:600;paint-order:stroke;stroke:var(--sheet);stroke-width:4px}.train .row{stroke:var(--line)}.train .run{stroke:var(--high);fill:none}.train .tip-end{fill:var(--high)}.train .stay{stroke:var(--high);stroke-width:1.5;stroke-dasharray:2 5}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;margin-top:3.5rem}.three>div{border-top:3px solid var(--green);padding-top:1rem}.three p,.step p{color:var(--soft);margin-top:.35rem}
+
+.film{position:relative;aspect-ratio:16/9;margin-top:2.5rem;background:#0c211a}.film iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.path{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:2.25rem 2rem;margin-top:3rem}.step{border-top:3px solid var(--green);padding-top:1rem}.pics{display:grid;grid-template-columns:1.55fr 1fr;gap:2.25rem;margin-top:3.5rem}.pics .wide{grid-column:1/-1}.pics .crop{aspect-ratio:1.03}.pics .crop img{width:100%;height:100%;object-fit:cover;object-position:top}.pics .kase{aspect-ratio:1.6}.pics .kase img{width:100%}
+.new{display:grid;grid-template-columns:repeat(2,1fr);gap:0 3rem;margin-top:2.5rem}.new li{border-top:1px solid var(--line);padding:1.1rem 0}.new b{display:block;font-size:1.125rem}.new span{color:var(--soft)}
+.n{display:grid;grid-template-columns:1.2fr repeat(3,1fr);border:solid var(--dline);border-width:1px 0;margin-top:3rem}.n div{padding:1.6rem 1.5rem 1.6rem 0}.n div+div{border-left:1px solid var(--dline);padding-left:1.5rem}.n dt{font-weight:600;font-size:clamp(2.75rem,5.6vw,4.75rem);line-height:1;letter-spacing:-.04em}.n dd{color:var(--dsoft);margin-top:.6rem}.n dl{margin:0}
+.use{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:3rem}.use li{border-top:1px solid var(--dline);padding:.85rem 0;color:#dfe7e2}.use h3+ul{margin-top:.9rem}
+footer{display:flex;flex-wrap:wrap;gap:.75rem 2rem;justify-content:space-between;padding-top:2rem;padding-bottom:2.5rem;color:var(--soft);font-size:.9375rem}footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
+@media(max-width:60rem){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0}.hero .shot{width:100%}.case,.pics{grid-template-columns:minmax(0,1fr)}.path{grid-template-columns:repeat(2,1fr)}.n{grid-template-columns:1fr 1fr}.n div:nth-child(3){border-left:0;padding-left:0}.n div:nth-child(n+3){border-top:1px solid var(--dline)}}
+@media(max-width:40rem){.three,.new,.use{grid-template-columns:minmax(0,1fr);gap:1.5rem}.new{gap:0}.path{gap:1.75rem 1.25rem}.case td{font-size:.9375rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero deep"><div class="wrap"><div>
+<svg class="logo" viewBox="0 0 34 24" aria-hidden="true"><path class="r" d="M1 4h32M1 12h32M1 20h32"/><path class="m" d="M5 4l8 16M14 20l8-8M22 12l7-8"/></svg>
+<h1>TRACE Lite</h1><p class="sub">От операций — к выявлению рисков</p>
+<p class="lead">Находит подозрительные связи в банковских операциях, показывает возможные маршруты средств и ведёт расследование до отчёта.</p>
+<div class="go"><a href="demo/">Открыть демо</a><a href="#video">Смотреть видео</a><a href="TRACE_Lite.pdf">Скачать PDF</a></div><small>QUATATHON 2026</small></div>
+<a class="shot" href="demo/" aria-label="Открыть демо"><img src="img/overview.jpg" width="1680" height="1050" alt="Обзор TRACE Lite: баллы, движение средств по дням и истории для проверки"></a></div></section>
+
+<section><div class="wrap"><h2>Схему видно только в связке операций</h2><p class="lead">Каждый перевод по отдельности выглядит обычным. TRACE Lite сопоставляет счета, суммы и время и показывает историю целиком.</p>
+<div class="case"><div><h3>В выписке: три строки среди тысячи</h3><table><tr><td>13.11 15:25</td><td><span class="id">ACC0071</span> → <span class="id">ACC0144</span></td><td>250 000 ₸</td></tr><tr><td>13.11 19:13</td><td><span class="id">ACC0144</span> → <span class="id">ACC0066</span></td><td>247 500 ₸</td></tr><tr><td>13.11 20:09</td><td><span class="id">ACC0066</span> → <span class="id">ACC0071</span></td><td>245 000 ₸</td></tr></table><p class="note">Между ними в файле ещё 12 операций других счетов.</p></div>
+<div><h3>В TRACE Lite: возможный возврат 98 % суммы за 4 ч 43 мин</h3><div class="sheet">@@TRAIN@@</div></div></div>
+<div class="three"><div><h3>Находит</h3><p>Оценивает каждую операцию и счёт от 0 до 100 и собирает связанные переводы в истории.</p></div><div><h3>Объясняет</h3><p>Показывает формулу балла, исходные строки, доводы за и против каждой версии.</p></div><div><h3>Доводит до отчёта</h3><p>Ведёт дело, проверяет доказательства, записывает действия и собирает PDF.</p></div></div></div></section>
+
+<section class="deep" id="video"><div class="wrap"><h2>Весь путь за три минуты</h2><p class="lead">От загрузки выписки до готового отчёта, с пояснениями на экране.</p><div class="film shot"><iframe src="https://www.youtube-nocookie.com/embed/@@VIDEO@@?rel=0" title="TRACE Lite, видео" loading="lazy" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div></section>
+
+<section><div class="wrap"><h2>Путь расследования в одном окне</h2><p class="lead">Пример из файла: одна операция с баллом 85 приводит к делу и отчёту.</p>
+<ol class="path"><li class="step"><h3>Операция</h3><p><span class="id">T000380</span>, 247 500 ₸, балл 85</p></li><li class="step"><h3>Счёт</h3><p><span class="id">ACC0144</span>, обычный расход 6 660 ₸</p></li><li class="step"><h3>Сеть</h3><p>10 прямых соседей, роль «транзит»</p></li><li class="step"><h3>Маршрут</h3><p>3 перевода, круг за 4 ч 43 мин</p></li><li class="step"><h3>Версии</h3><p>5 версий сравниваются сразу</p></li><li class="step"><h3>Доказательства</h3><p>35 записей с проверкой источника</p></li><li class="step"><h3>Вопрос</h3><p>Каким был остаток до перевода?</p></li><li class="step"><h3>Отчёт</h3><p>PDF и JSON с контрольной суммой</p></li></ol>
+<div class="pics"><figure><div class="shot kase"><img src="img/case.jpg" width="1680" height="1050" loading="lazy" alt="Дело: версии, доказательства и следующий вопрос"></div><figcaption>Дело: следующий вопрос, который уточнит версии</figcaption></figure><figure><div class="shot crop"><img src="img/near-graph.jpg" width="1321" height="1277" loading="lazy" alt="Граф связей счёта"></div><figcaption>Сеть: кто платил счёту и кому платил он</figcaption></figure><figure class="wide"><div class="shot"><img src="img/flow.jpg" width="1680" height="1050" loading="lazy" alt="Возможный маршрут средств с границами суммы"></div><figcaption>Маршрут: сколько могло пройти и какие есть другие пути</figcaption></figure></div>
+<ul class="new"><li><b>Маршрут с границами суммы</b><span>76 возможных маршрутов, у каждого нижняя и верхняя граница</span></li><li><b>Проверка с двух сторон</b><span>Подозрительные и обычные версии сравниваются по одним правилам</span></li><li><b>Следующий лучший вопрос</b><span>Система выбирает, какой документ сильнее всего изменит картину</span></li><li><b>Помощник расследования</b><span>10 инструментов анализа и ссылка на каждую операцию в ответе</span></li></ul></div></section>
+
+<section class="deep"><div class="wrap"><h2>1000 операций превращаются в 19 историй с приоритетом</h2><p class="lead">Аналитик начинает с главного и сразу видит основания, связи и следующий шаг.</p>
+<dl class="n"><div><dt>1000</dt><dd>операций оценены и объяснены</dd></div><div><dt>76</dt><dd>операций с баллом от 70: первая очередь проверки</dd></div><div><dt>205</dt><dd>счетов с профилем и связями</dd></div><div><dt>19</dt><dd>историй готовы к расследованию</dd></div></dl>
+<div class="use"><div><h3>Где применяется</h3><ul><li>Банк и платёжная служба: очередь проверки и готовое дело</li><li>Комплаенс: единый журнал и отчёт с проверяемыми источниками</li><li>Обучение аналитиков на синтетических данных</li></ul></div><div><h3>Попробуйте сами</h3><ul><li>Демо считает прямо в браузере, файл с операциями никуда не отправляется</li><li>Можно открыть конкурсный файл или загрузить свой CSV</li><li>Балл задаёт порядок проверки, решение принимает аналитик</li></ul><div class="go"><a href="demo/">Открыть демо</a><a href="https://github.com/rrakhatius-glitch/trace-lite">Код на GitHub</a></div></div></div></div></section>
+</main>
+<footer class="wrap"><span>TRACE Lite, QUATATHON 2026. Данные синтетические.</span><nav aria-label="Ссылки"><a href="demo/">Демо</a><a href="TRACE_Lite.pdf">Презентация в PDF</a><a href="https://youtu.be/@@VIDEO@@">Видео</a><a href="https://github.com/rrakhatius-glitch/trace-lite">Код</a></nav></footer>
+</body>
+</html>

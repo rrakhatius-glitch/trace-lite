@@ -2,6 +2,8 @@
 
 Система анализа банковских операций: находит подозрительные связи, показывает возможные маршруты средств и помогает провести расследование до отчёта. Работает на вашем компьютере в браузере.
 
+**[Открыть демо в браузере](https://rrakhatius-glitch.github.io/trace-lite/demo/)** · [Презентация](https://rrakhatius-glitch.github.io/trace-lite/) · [Видео, 3 минуты](https://youtu.be/TotMor3bQVE) · [Слайды в PDF](presentation/TRACE_Lite.pdf)
+
 ![Обзор TRACE Lite](presentation/shots/overview.jpg)
 
 ## Запуск
@@ -89,3 +91,7 @@ $env:PYTHONPATH = ".;tests_aml"
 ## Лицензии шрифтов
 
 IBM Plex и Onest распространяются по SIL Open Font License 1.1, тексты лежат в `trace_aml/web/static/fonts`.
+
+## Сайт
+
+Демо выполняет тот же код Python прямо в браузере, без сервера: файл с операциями не покидает компьютер, дела живут до закрытия вкладки. Собрать сайт: `python site/build.py`, готовые файлы лежат в ветке `gh-pages`.

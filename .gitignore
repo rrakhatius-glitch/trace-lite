@@ -45,3 +45,6 @@ workspace/
 
 # готовые ролики велики для репозитория, собираются командой из presentation/video/README.md
 /presentation/video/*.mp4
+
+# собранный сайт, живёт в ветке gh-pages
+/_site/
