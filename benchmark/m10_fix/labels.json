@@ -1,0 +1,1391 @@
+[
+ {
+  "accounts": {
+   "A": "ACC0176",
+   "M": "ACC0512",
+   "X1": "ACC0798",
+   "X2": "ACC0733"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": "все операции",
+  "fix": 1,
+  "form": "положительный",
+  "id": "F1-P1",
+  "kind": "П",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000061",
+   "T000062",
+   "T000063"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "поступление ушло двумя частями двум людям",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag"
+  ],
+  "why": "98 % ушло за полтора часа"
+ },
+ {
+  "accounts": {
+   "A": "ACC0801",
+   "M": "ACC0641",
+   "X": "ACC0927"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": "все операции",
+  "fix": 1,
+  "form": "положительный",
+  "id": "F1-P2",
+  "kind": "П",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000061",
+   "T000062",
+   "T000063",
+   "T000064"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "три части одному и тому же получателю",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag"
+  ],
+  "why": "98 % ушло за два часа"
+ },
+ {
+  "accounts": {
+   "A": "ACC0262",
+   "M": "ACC0698",
+   "X": "ACC0592"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": "все операции",
+  "fix": 1,
+  "form": "положительный",
+  "id": "F1-P3",
+  "kind": "П",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000061",
+   "T000062",
+   "T000063"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "один плательщик прислал двумя платежами, ушло одним",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag"
+  ],
+  "why": "98 % двух поступлений ушло вместе"
+ },
+ {
+  "accounts": {
+   "A": "ACC0539",
+   "M": "ACC0534",
+   "X1": "ACC0104",
+   "X2": "ACC0165",
+   "X3": "ACC0978"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": "все операции",
+  "fix": 1,
+  "form": "положительный",
+  "id": "F1-P4",
+  "kind": "П",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000064",
+   "T000065",
+   "T000066",
+   "T000067"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": "strong",
+  "title": "деньги обычно лежат неделями, а это поступление разошлось за час",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag"
+  ],
+  "why": "и суммы, и скорость необычны для самого счёта"
+ },
+ {
+  "accounts": {
+   "HOME": "ACC0727",
+   "JOB": "ACC0678",
+   "M": "ACC0160",
+   "UTIL": "ACC0442"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": "known_or_popular",
+  "fix": 1,
+  "form": "отрицательный",
+  "id": "F1-O1",
+  "kind": "О",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000056",
+   "T000057",
+   "T000058"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "зарплата сразу ушла на аренду и коммунальные, как и раньше",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "silent",
+   "ordinary"
+  ],
+  "why": "те же получатели две недели назад"
+ },
+ {
+  "accounts": {
+   "A": "ACC0662",
+   "M": "ACC0324",
+   "X1": "ACC0421",
+   "X2": "ACC0557"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": null,
+  "fix": 1,
+  "form": "отрицательный",
+  "id": "F1-O2",
+  "kind": "О",
+  "limit": "Обычная трата.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000061",
+   "T000062",
+   "T000063"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "из поступления потрачено 40 % двумя платежами",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "silent",
+   "ordinary"
+  ],
+  "why": "большая часть осталась на счёте"
+ },
+ {
+  "accounts": {
+   "A": "ACC0623",
+   "M": "ACC0323",
+   "X1": "ACC0955",
+   "X2": "ACC0167"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": null,
+  "fix": 1,
+  "form": "отрицательный",
+  "id": "F1-O3",
+  "kind": "О",
+  "limit": "Медленный вывод так не поймать.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000061",
+   "T000062",
+   "T000067"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "поступление потрачено частями за двое суток",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "silent",
+   "ordinary"
+  ],
+  "why": "для одного платежа такая задержка тоже не считается быстрой"
+ },
+ {
+  "accounts": {
+   "DAD": "ACC0950",
+   "M": "ACC0213",
+   "MOM": "ACC0824",
+   "UNI": "ACC0326"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": "known_or_popular",
+  "fix": 1,
+  "form": "отрицательный",
+  "id": "F1-O4",
+  "kind": "О",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000061",
+   "T000062",
+   "T000063"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "родители вдвоём прислали на учёбу, вуз получает от многих",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "silent",
+   "ordinary"
+  ],
+  "why": "получателю платят многие"
+ },
+ {
+  "accounts": {
+   "A": "ACC0110",
+   "M": "ACC0758",
+   "X1": "ACC0159",
+   "X2": "ACC0719"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": "одно время",
+  "fix": 1,
+  "form": "пограничный",
+  "id": "F1-N1",
+  "kind": "Н",
+  "limit": "Порядок по ID операции устанавливать нельзя.",
+  "links": [],
+  "moment": null,
+  "never": [
+   [
+    "T000061",
+    "T000062"
+   ]
+  ],
+  "ordinary": [],
+  "pattern": [
+   "T000061",
+   "T000062",
+   "T000063"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "одна из двух частей ушла в ту же секунду, что пришли деньги",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "refused"
+  ],
+  "why": "без первой части условий пересылки нет"
+ },
+ {
+  "accounts": {
+   "A1": "ACC0588",
+   "A2": "ACC0989",
+   "M": "ACC0771",
+   "X": "ACC0295"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": "одно время",
+  "fix": 1,
+  "form": "пограничный",
+  "id": "F1-N2",
+  "kind": "Н",
+  "limit": "Порядок по ID операции устанавливать нельзя.",
+  "links": [],
+  "moment": null,
+  "never": [
+   [
+    "T000070",
+    "T000071"
+   ]
+  ],
+  "ordinary": [],
+  "pattern": [
+   "T000069",
+   "T000070",
+   "T000071"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "второе поступление и выход прошли в одну секунду",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "refused"
+  ],
+  "why": "без второго поступления выход вдвое больше входа"
+ },
+ {
+  "accounts": {
+   "A": "ACC0730",
+   "M": "ACC0201",
+   "X0": "ACC0316",
+   "X1": "ACC0717",
+   "X2": "ACC0916",
+   "X3": "ACC0135",
+   "X4": "ACC0511",
+   "X5": "ACC0890",
+   "X6": "ACC0274"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": "все операции",
+  "fix": 1,
+  "form": "пограничный",
+  "id": "F1-B1",
+  "kind": "П",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000061",
+   "T000062",
+   "T000063",
+   "T000064",
+   "T000065",
+   "T000066",
+   "T000067",
+   "T000068"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "семь частей за 17 часов: у самого края окна",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag"
+  ],
+  "why": "98 % ушло, но разрыв большой"
+ },
+ {
+  "accounts": {
+   "A1": "ACC0946",
+   "A2": "ACC0874",
+   "M": "ACC0673",
+   "X1": "ACC0597",
+   "X2": "ACC0938"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": "все операции",
+  "fix": 1,
+  "form": "пограничный",
+  "id": "F1-B2",
+  "kind": "П",
+  "limit": "Какая часть какого поступления ушла, неизвестно.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000069",
+   "T000070",
+   "T000071",
+   "T000072"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "два поступления вперемешку ушли двумя частями",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag"
+  ],
+  "why": "97,5 % двух поступлений ушло двумя платежами"
+ },
+ {
+  "accounts": {
+   "A": "ACC0209",
+   "M": "ACC0610",
+   "X": "ACC0183"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": "все операции",
+  "fix": 2,
+  "form": "положительный",
+  "id": "F2-P1",
+  "kind": "П",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000064",
+   "T000065"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": "strong",
+  "title": "деньги обычно лежат, а это поступление ушло через 24 минуты",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag"
+  ],
+  "why": "сумма и скорость необычны для истории самого счёта"
+ },
+ {
+  "accounts": {
+   "A1": "ACC0216",
+   "A2": "ACC0316",
+   "M": "ACC0819",
+   "X1": "ACC0318",
+   "X2": "ACC0892"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": null,
+  "fix": 2,
+  "form": "положительный",
+  "id": "F2-P2",
+  "kind": "П",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000069",
+   "T000070",
+   "T000071",
+   "T000072"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": "strong",
+  "title": "два крупных поступления подряд, оба ушли разным людям",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag"
+  ],
+  "why": "ушло почти всё пришедшее, а не одно поступление, и суммы необычны"
+ },
+ {
+  "accounts": {
+   "A": "ACC0715",
+   "M1": "ACC0142",
+   "M2": "ACC0803",
+   "X": "ACC0365"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": "все операции",
+  "fix": 2,
+  "form": "положительный",
+  "id": "F2-P3",
+  "kind": "П",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000075",
+   "T000076",
+   "T000077"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": "strong",
+  "title": "цепочка через двух посредников, у обоих деньги обычно лежат",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag"
+  ],
+  "why": "на обоих счетах суммы и скорость необычны"
+ },
+ {
+  "accounts": {
+   "A": "ACC0592",
+   "M": "ACC0594",
+   "X": "ACC0832"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": null,
+  "fix": 2,
+  "form": "отрицательный",
+  "id": "F2-O1",
+  "kind": "О",
+  "limit": "Подозрительная разовая пересылка выглядит так же.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000061",
+   "T000062"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": "flag",
+  "title": "разовая помощь: первое поступление переслано новому человеку",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag",
+   "silent",
+   "ordinary"
+  ],
+  "why": "кроме самой пересылки, в файле ничего нет"
+ },
+ {
+  "accounts": {
+   "M": "ACC0308",
+   "k0": "ACC0559",
+   "z0": "ACC0981"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": null,
+  "fix": 2,
+  "form": "отрицательный",
+  "id": "F2-O2",
+  "kind": "О",
+  "limit": "Тип клиента файл не называет.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000063",
+   "T000064"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": "flag",
+  "title": "посредник с десятью клиентами и одним тарифом",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag",
+   "silent",
+   "ordinary"
+  ],
+  "why": "для этого счёта пересылка — обычное дело"
+ },
+ {
+  "accounts": {
+   "A": "ACC0320",
+   "M1": "ACC0930",
+   "M2": "ACC0616",
+   "X": "ACC0962"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": null,
+  "fix": 2,
+  "form": "отрицательный",
+  "id": "F2-O3",
+  "kind": "О",
+  "limit": "Владельцев счетов файл не называет.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000069",
+   "T000070",
+   "T000071"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": "flag",
+  "title": "перевод между своими счетами без истории поступлений",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag",
+   "silent",
+   "ordinary"
+  ],
+  "why": "один факт пересылки нельзя считать дважды"
+ },
+ {
+  "accounts": {
+   "A": "ACC0647",
+   "M": "ACC0410",
+   "X": "ACC0447"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": "неизвестно",
+  "fix": 2,
+  "form": "пограничный",
+  "id": "F2-B1",
+  "kind": "Н",
+  "limit": "Новый счёт не равен подозрительному.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000053",
+   "T000054"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": "flag",
+  "title": "у счёта почти нет истории: судить о силе не по чему",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "flag"
+  ],
+  "why": "сравнить не с чем"
+ },
+ {
+  "accounts": {
+   "HOME": "ACC0963",
+   "JOB": "ACC0112",
+   "M": "ACC0203"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": "known_or_popular",
+  "fix": 3,
+  "form": "отрицательный",
+  "id": "F3-O1",
+  "kind": "О",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": [
+   "strong",
+   "flag"
+  ],
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000019",
+   "T000020"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "первая аренда из зарплаты; через две недели всё повторилось",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "silent",
+   "ordinary"
+  ],
+  "why": "те же стороны и суммы позже"
+ },
+ {
+  "accounts": {
+   "F1": "ACC0582",
+   "F2": "ACC0168",
+   "F3": "ACC0664"
+  },
+  "codes": [
+   "СЦ-2"
+  ],
+  "explain": "mutual_payments",
+  "fix": 3,
+  "form": "отрицательный",
+  "id": "F3-O2",
+  "kind": "О",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": [
+   "strong",
+   "flag"
+  ],
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000025",
+   "T000027",
+   "T000028"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "первый круг расчётов трёх фирм; через две недели повторился",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "silent",
+   "ordinary"
+  ],
+  "why": "круг регулярный"
+ },
+ {
+  "accounts": {
+   "A": "ACC0307",
+   "w0": "ACC0380",
+   "w1": "ACC0699",
+   "w2": "ACC0310",
+   "w3": "ACC0591",
+   "w4": "ACC0448"
+  },
+  "codes": [
+   "СЦ-4"
+  ],
+  "explain": "same_people",
+  "fix": 3,
+  "form": "отрицательный",
+  "id": "F3-O3",
+  "kind": "О",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": [
+   "strong",
+   "flag"
+  ],
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000019",
+   "T000020",
+   "T000021",
+   "T000022",
+   "T000023"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "первая зарплата пяти сотрудникам; через две недели вторая",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "silent",
+   "ordinary"
+  ],
+  "why": "те же люди позже"
+ },
+ {
+  "accounts": {
+   "A": "ACC0861",
+   "Q": "ACC0654"
+  },
+  "codes": [
+   "СЦ-5"
+  ],
+  "explain": "same_series",
+  "fix": 3,
+  "form": "отрицательный",
+  "id": "F3-O4",
+  "kind": "О",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": [
+   "strong",
+   "flag"
+  ],
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000019",
+   "T000020",
+   "T000021",
+   "T000023"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "первая оплата частями; через две недели такая же",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "silent",
+   "ordinary"
+  ],
+  "why": "та же серия тому же получателю позже"
+ },
+ {
+  "accounts": {
+   "S": "ACC0564",
+   "T": "ACC0760",
+   "m0": "ACC0784",
+   "m1": "ACC0389",
+   "m2": "ACC0980",
+   "m3": "ACC0372"
+  },
+  "codes": [
+   "СЦ-8"
+  ],
+  "explain": "same_people",
+  "fix": 3,
+  "form": "отрицательный",
+  "id": "F3-O5",
+  "kind": "О",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": [
+   "strong",
+   "flag"
+  ],
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000032",
+   "T000033",
+   "T000034",
+   "T000036",
+   "T000037",
+   "T000038",
+   "T000039",
+   "T000040"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "первая зарплата и общая аренда; через две недели повторились",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "silent",
+   "ordinary"
+  ],
+  "why": "те же люди позже"
+ },
+ {
+  "accounts": {
+   "HALL": "ACC0164",
+   "K": "ACC0906",
+   "p0": "ACC0810",
+   "p1": "ACC0450",
+   "p2": "ACC0190",
+   "p3": "ACC0897",
+   "p4": "ACC0201"
+  },
+  "codes": [
+   "СЦ-3"
+  ],
+  "explain": "known_payers",
+  "fix": 3,
+  "form": "отрицательный",
+  "id": "F3-O6",
+  "kind": "О",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": [
+   "strong",
+   "flag"
+  ],
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000019",
+   "T000020",
+   "T000021",
+   "T000023",
+   "T000024",
+   "T000025"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "первая складчина за зал; через две недели те же люди",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "silent",
+   "ordinary"
+  ],
+  "why": "те же плательщики позже"
+ },
+ {
+  "accounts": {
+   "A": "ACC0201",
+   "M": "ACC0663",
+   "X": "ACC0149"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": null,
+  "fix": 3,
+  "form": "положительный",
+  "id": "F3-P1",
+  "kind": "П",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": [
+   "strong",
+   "flag"
+  ],
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000022",
+   "T000023"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "через две недели тот же отправитель, но деньги ушли другому",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag"
+  ],
+  "why": "получатель не повторился"
+ },
+ {
+  "accounts": {
+   "A": "ACC0802",
+   "M": "ACC0427",
+   "X": "ACC0216"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": null,
+  "fix": 3,
+  "form": "положительный",
+  "id": "F3-P2",
+  "kind": "П",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": [
+   "strong",
+   "flag"
+  ],
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000022",
+   "T000023"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "те же стороны повторились через три дня",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag"
+  ],
+  "why": "повтор внутри недели может быть той же схемой"
+ },
+ {
+  "accounts": {
+   "S": "ACC0914",
+   "T": "ACC0634",
+   "m0": "ACC0523",
+   "m1": "ACC0258",
+   "m2": "ACC0128",
+   "m3": "ACC0246"
+  },
+  "codes": [
+   "СЦ-8"
+  ],
+  "explain": null,
+  "fix": 3,
+  "form": "положительный",
+  "id": "F3-P3",
+  "kind": "П",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": [
+   "strong",
+   "flag"
+  ],
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000032",
+   "T000033",
+   "T000034",
+   "T000036",
+   "T000037",
+   "T000038",
+   "T000039",
+   "T000040"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "позже отправитель платил только одному из четырёх посредников",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag"
+  ],
+  "why": "привычки у остальных не видно"
+ },
+ {
+  "accounts": {
+   "A": "ACC0864",
+   "M": "ACC0758",
+   "X": "ACC0416"
+  },
+  "codes": [
+   "СЦ-1"
+  ],
+  "explain": "позже",
+  "fix": 3,
+  "form": "пограничный",
+  "id": "F3-B1",
+  "kind": "Н",
+  "limit": "Повтор — не доказательство законности; на момент первой операции его не было видно.",
+  "links": [],
+  "moment": [
+   "strong",
+   "flag"
+  ],
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000022",
+   "T000023"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "пересылка повторилась один раз через десять дней: привычка или вторая схема",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "ordinary"
+  ],
+  "why": "файл показывает повтор, но не причину"
+ },
+ {
+  "accounts": {
+   "A": "ACC0869",
+   "Q": "ACC0991"
+  },
+  "codes": [
+   "СЦ-5"
+  ],
+  "explain": "popular_receiver",
+  "fix": 4,
+  "form": "отрицательный",
+  "id": "F4-O1",
+  "kind": "О",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000063",
+   "T000064",
+   "T000065",
+   "T000066"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "оплата частями магазину с девятью покупателями",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "silent",
+   "ordinary"
+  ],
+  "why": "получателю платят многие"
+ },
+ {
+  "accounts": {
+   "A": "ACC0594",
+   "Q": "ACC0164"
+  },
+  "codes": [
+   "СЦ-5"
+  ],
+  "explain": "popular_receiver",
+  "fix": 4,
+  "form": "отрицательный",
+  "id": "F4-O2",
+  "kind": "О",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000059",
+   "T000060",
+   "T000061",
+   "T000062"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "у получателя ровно пять других плательщиков",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "silent",
+   "ordinary"
+  ],
+  "why": "прежний порог популярности — пять"
+ },
+ {
+  "accounts": {
+   "A": "ACC0309",
+   "Q": "ACC0298"
+  },
+  "codes": [
+   "СЦ-5"
+  ],
+  "explain": "все операции",
+  "fix": 4,
+  "form": "положительный",
+  "id": "F4-P1",
+  "kind": "П",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000058",
+   "T000059",
+   "T000060",
+   "T000061"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "у получателя четыре других плательщика",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag"
+  ],
+  "why": "до порога популярности не хватает"
+ },
+ {
+  "accounts": {
+   "A": "ACC0924",
+   "Q": "ACC0846"
+  },
+  "codes": [
+   "СЦ-5"
+  ],
+  "explain": "все операции",
+  "fix": 4,
+  "form": "положительный",
+  "id": "F4-P2",
+  "kind": "П",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000054",
+   "T000055",
+   "T000056",
+   "T000057"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": "strong",
+  "title": "получателю больше никто не платит",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag"
+  ],
+  "why": "серия после одного поступления, раньше таких не было"
+ },
+ {
+  "accounts": {
+   "A": "ACC0974",
+   "Q": "ACC0564"
+  },
+  "codes": [
+   "СЦ-5"
+  ],
+  "explain": "все операции",
+  "fix": 4,
+  "form": "положительный",
+  "id": "F4-P3",
+  "kind": "П",
+  "limit": "Одинаковая цена товара выглядит похоже.",
+  "links": [],
+  "moment": null,
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000066",
+   "T000067",
+   "T000068",
+   "T000069"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "получателю платят шестеро, и все суммами чуть ниже того же порога",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "strong",
+   "flag"
+  ],
+  "why": "такие плательщики не показывают обычную торговлю"
+ },
+ {
+  "accounts": {
+   "A": "ACC0211",
+   "Q": "ACC0378"
+  },
+  "codes": [
+   "СЦ-5"
+  ],
+  "explain": "popular_receiver",
+  "fix": 4,
+  "form": "пограничный",
+  "id": "F4-B1",
+  "kind": "Н",
+  "limit": "Связь означает «могло пройти»: остатки на счетах неизвестны.",
+  "links": [],
+  "moment": [
+   "strong",
+   "flag"
+  ],
+  "never": [],
+  "ordinary": [],
+  "pattern": [
+   "T000054",
+   "T000055",
+   "T000056",
+   "T000057"
+  ],
+  "reasons": [],
+  "same": false,
+  "signs": [],
+  "strength": null,
+  "title": "другие покупатели появились только после серии",
+  "twin": "",
+  "typology": "СЦ",
+  "want": [
+   "ordinary"
+  ],
+  "why": "на момент серии популярность не была видна"
+ }
+]

@@ -1,0 +1,7 @@
+transaction_id,timestamp,sender_account,receiver_account,amount,channel,city,sender_account_age_days
+a,2026-11-03 00:00:00,B0,S,40000,mobile,Актобе,400
+b,2026-11-03 00:00:00,B1,S,40000,mobile,Актобе,400
+c,2026-11-03 02:00:00,B2,S,40000,web,Астана,400
+d,2026-11-03 03:00:00,B3,S,40000,card,,400
+e,2026-11-03 04:00:00,B4,S, 40000.00 ,card,Алматы,
+w,2026-11-03 14:00:00,S,P,160000,mobile,Актобе,400

@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.tmp
+*.pyc
+.env
+.env.*
+
+# дела аналитика и временные базы
+workspace/
+*.db
+*.db-*
+
+# местные настройки
+.claude/
+
+# внутренние материалы разработки
+/EXTRACTION_PACKAGE_*/
+/PART_02_03_*
+/STEP-*
+/METHODOLOGY_DEFECTS.md
+/TRACE_Lite_Stage_0-4.md
+/work_copy_fixes/
+/review_m16/
+/audit/
+/releases/
+/research/
+/candidate_v9/
+
+# ролик: кадры и записи автора
+/presentation/video/frames/
+/presentation/video/media/*
+!/presentation/video/media/.gitkeep
+/presentation/slides.build.html

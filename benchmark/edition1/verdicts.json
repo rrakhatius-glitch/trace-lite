@@ -1,0 +1,7550 @@
+[
+ {
+  "id": "TY01-P1",
+  "kind": "П",
+  "links": {
+   "expected": 1,
+   "extra": 0,
+   "found": 1,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    2,
+    2
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    2,
+    2
+   ],
+   "explained": false,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 58.0
+  }
+ },
+ {
+  "id": "TY01-P2",
+  "kind": "П",
+  "links": {
+   "expected": 3,
+   "extra": 0,
+   "found": 3,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    4,
+    4
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    4,
+    4
+   ],
+   "explained": true,
+   "moment": 58.3,
+   "noise": [],
+   "outcome": "найдено",
+   "reason": "Транзит",
+   "score": 79.2
+  }
+ },
+ {
+  "id": "TY01-P3",
+  "kind": "П",
+  "links": {
+   "expected": 3,
+   "extra": 0,
+   "found": 3,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    4
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    3,
+    4
+   ],
+   "explained": false,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 60.4
+  }
+ },
+ {
+  "id": "TY01-P4",
+  "kind": "П",
+  "links": {
+   "expected": 2,
+   "extra": 0,
+   "found": 2,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    3
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    2,
+    3
+   ],
+   "explained": true,
+   "moment": 47.3,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Транзит",
+   "score": 51.4
+  }
+ },
+ {
+  "id": "TY01-B1",
+  "kind": "П",
+  "links": {
+   "expected": 1,
+   "extra": 0,
+   "found": 1,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    2,
+    2
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    2,
+    2
+   ],
+   "explained": false,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 47.0
+  }
+ },
+ {
+  "id": "TY01-B2",
+  "kind": "П",
+  "links": {
+   "expected": 3,
+   "extra": 0,
+   "found": 3,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    2,
+    4
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    4,
+    4
+   ],
+   "explained": false,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TY01-B3",
+  "kind": "П",
+  "links": {
+   "expected": 1,
+   "extra": 0,
+   "found": 1,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    2
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    2,
+    2
+   ],
+   "explained": false,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 47.0
+  }
+ },
+ {
+  "id": "TY01-B4",
+  "kind": "П",
+  "links": {
+   "expected": 1,
+   "extra": 0,
+   "found": 1,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    2,
+    2
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    2,
+    2
+   ],
+   "explained": false,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 58.0
+  }
+ },
+ {
+  "id": "TY01-B5",
+  "kind": "П",
+  "links": {
+   "expected": 1,
+   "extra": 0,
+   "found": 1,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    2,
+    2
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    2,
+    2
+   ],
+   "explained": false,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 58.0
+  }
+ },
+ {
+  "id": "TY01-B6",
+  "kind": "П",
+  "links": {
+   "expected": 1,
+   "extra": 0,
+   "found": 1,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    2,
+    3
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    3,
+    3
+   ],
+   "explained": false,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 60.4
+  }
+ },
+ {
+  "id": "TY01-H1",
+  "kind": "О",
+  "links": {
+   "expected": 1,
+   "extra": 0,
+   "found": 1,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    2,
+    2
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    2,
+    2
+   ],
+   "explained": null,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 58.0
+  }
+ },
+ {
+  "id": "TY01-H2",
+  "kind": "О",
+  "links": {
+   "expected": 3,
+   "extra": 0,
+   "found": 3,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    4,
+    4
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    4,
+    4
+   ],
+   "explained": null,
+   "moment": 58.3,
+   "noise": [],
+   "outcome": "ложная тревога",
+   "reason": "Транзит",
+   "score": 79.2
+  }
+ },
+ {
+  "id": "TY01-H3",
+  "kind": "О",
+  "links": {
+   "expected": 1,
+   "extra": 0,
+   "found": 1,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    2
+   ],
+   "codes": [
+    "СЦ-1 ordinary"
+   ],
+   "explained": true,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "лишнее внимание",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    2,
+    2
+   ],
+   "explained": null,
+   "moment": 41.7,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Транзит",
+   "score": 44.7
+  }
+ },
+ {
+  "id": "TY01-H4",
+  "kind": "О",
+  "links": {
+   "expected": 1,
+   "extra": 0,
+   "found": 1,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    2,
+    2
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-9 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [
+    "T000027",
+    "T000028",
+    "T000033",
+    "T000035",
+    "T000043",
+    "T000044",
+    "T000048",
+    "T000049",
+    "T000057",
+    "T000058"
+   ],
+   "other": [
+    "СЦ-9"
+   ],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    2,
+    2
+   ],
+   "explained": null,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 58.0
+  }
+ },
+ {
+  "id": "TY01-E1",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    2
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    1,
+    2
+   ],
+   "explained": null,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 47.0
+  }
+ },
+ {
+  "id": "TY01-E2",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    2
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    2
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TY01-N1",
+  "kind": "Н",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    2
+   ],
+   "codes": [
+    "СЦ-1 refused"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "верный отказ",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "вывод без данных",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    2,
+    2
+   ],
+   "explained": null,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 47.0
+  }
+ },
+ {
+  "id": "TY02-P1",
+  "kind": "П",
+  "links": {
+   "expected": 2,
+   "extra": 0,
+   "found": 2,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    3,
+    3
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-2 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    3,
+    3
+   ],
+   "explained": true,
+   "moment": 85.0,
+   "noise": [],
+   "outcome": "найдено",
+   "reason": "Возврат к источнику",
+   "score": 92.0
+  }
+ },
+ {
+  "id": "TY02-P2",
+  "kind": "П",
+  "links": {
+   "expected": 4,
+   "extra": 0,
+   "found": 4,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    5,
+    5
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-2 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    5,
+    5
+   ],
+   "explained": true,
+   "moment": 85.0,
+   "noise": [],
+   "outcome": "найдено",
+   "reason": "Возврат к источнику",
+   "score": 92.5
+  }
+ },
+ {
+  "id": "TY02-P3",
+  "kind": "П",
+  "links": {
+   "expected": 4,
+   "extra": 0,
+   "found": 4,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    5,
+    5
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-2 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    5,
+    5
+   ],
+   "explained": false,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 58.0
+  }
+ },
+ {
+  "id": "TY02-B1",
+  "kind": "П",
+  "links": {
+   "expected": 6,
+   "extra": 0,
+   "found": 6,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    7,
+    7
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-2 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    7,
+    7
+   ],
+   "explained": false,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 60.4
+  }
+ },
+ {
+  "id": "TY02-B2",
+  "kind": "П",
+  "links": {
+   "expected": 3,
+   "extra": 0,
+   "found": 3,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    4
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    4,
+    4
+   ],
+   "explained": false,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TY02-B3",
+  "kind": "П",
+  "links": {
+   "expected": 2,
+   "extra": 0,
+   "found": 2,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    3
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "под другим названием",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    2,
+    3
+   ],
+   "explained": false,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 47.0
+  }
+ },
+ {
+  "id": "TY02-B4",
+  "kind": "П",
+  "links": {
+   "expected": 2,
+   "extra": 0,
+   "found": 2,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    3,
+    3
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-2 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [
+    "T000066",
+    "T000073"
+   ],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "замечено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    3,
+    3
+   ],
+   "explained": true,
+   "moment": 85.0,
+   "noise": [],
+   "outcome": "найдено",
+   "reason": "Возврат к источнику",
+   "score": 92.0
+  }
+ },
+ {
+  "id": "TY02-B5",
+  "kind": "П",
+  "links": {
+   "expected": 4,
+   "extra": 0,
+   "found": 4,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    5,
+    5
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-2 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    2,
+    5
+   ],
+   "explained": false,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 47.0
+  }
+ },
+ {
+  "id": "TY02-H1",
+  "kind": "О",
+  "links": {
+   "expected": 2,
+   "extra": 0,
+   "found": 2,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    3,
+    3
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-2 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    3,
+    3
+   ],
+   "explained": null,
+   "moment": 85.0,
+   "noise": [],
+   "outcome": "ложная тревога",
+   "reason": "Возврат к источнику",
+   "score": 92.0
+  }
+ },
+ {
+  "id": "TY02-H2",
+  "kind": "О",
+  "links": {
+   "expected": 2,
+   "extra": 0,
+   "found": 2,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    3
+   ],
+   "codes": [
+    "СЦ-1 ordinary",
+    "СЦ-2 ordinary"
+   ],
+   "explained": true,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    3,
+    3
+   ],
+   "explained": null,
+   "moment": 85.0,
+   "noise": [],
+   "outcome": "ложная тревога",
+   "reason": "Возврат к источнику",
+   "score": 91.8
+  }
+ },
+ {
+  "id": "TY02-H3",
+  "kind": "О",
+  "links": {
+   "expected": 2,
+   "extra": 0,
+   "found": 2,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    3,
+    3
+   ],
+   "codes": [
+    "СЦ-2 flag"
+   ],
+   "explained": false,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "лишнее внимание",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    3,
+    3
+   ],
+   "explained": null,
+   "moment": 59.9,
+   "noise": [
+    "T000016"
+   ],
+   "outcome": "ложная тревога",
+   "reason": "Возврат к источнику",
+   "score": 78.4
+  }
+ },
+ {
+  "id": "TY02-E1",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    2
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    2,
+    2
+   ],
+   "explained": null,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 47.0
+  }
+ },
+ {
+  "id": "TY02-N1",
+  "kind": "Н",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    3
+   ],
+   "codes": [
+    "СЦ-1 refused"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "верный отказ",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "вывод без данных",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    3,
+    3
+   ],
+   "explained": null,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 47.0
+  }
+ },
+ {
+  "id": "TY03-P1",
+  "kind": "П",
+  "links": {
+   "expected": 6,
+   "extra": 0,
+   "found": 6,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    7,
+    7
+   ],
+   "codes": [
+    "СЦ-3 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "замечено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    7,
+    7
+   ],
+   "explained": true,
+   "moment": 75.0,
+   "noise": [],
+   "outcome": "найдено",
+   "reason": "Сбор и вывод",
+   "score": 75.0
+  }
+ },
+ {
+  "id": "TY03-P2",
+  "kind": "П",
+  "links": {
+   "expected": 12,
+   "extra": 0,
+   "found": 12,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    13,
+    13
+   ],
+   "codes": [
+    "СЦ-3 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    13,
+    13
+   ],
+   "explained": true,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Сбор и вывод",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TY03-P3",
+  "kind": "П",
+  "links": {
+   "expected": 12,
+   "extra": 0,
+   "found": 12,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    8,
+    8
+   ],
+   "codes": [
+    "СЦ-3 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    8,
+    8
+   ],
+   "explained": true,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Сбор и вывод",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TY03-B1",
+  "kind": "П",
+  "links": {
+   "expected": 3,
+   "extra": 0,
+   "found": 3,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    4,
+    7
+   ],
+   "codes": [
+    "СЦ-3 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    1,
+    7
+   ],
+   "explained": false,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TY03-B2",
+  "kind": "П",
+  "links": {
+   "expected": 3,
+   "extra": 0,
+   "found": 3,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    4,
+    4
+   ],
+   "codes": [
+    "СЦ-3 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "замечено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    1,
+    4
+   ],
+   "explained": false,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TY03-B3",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    11,
+    11
+   ],
+   "codes": [
+    "СЦ-3 flag",
+    "СЦ-4 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-4"
+   ],
+   "outcome": "замечено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    11,
+    11
+   ],
+   "explained": true,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Сбор и вывод",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TY03-B4",
+  "kind": "П",
+  "links": {
+   "expected": 5,
+   "extra": 0,
+   "found": 5,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    6,
+    6
+   ],
+   "codes": [
+    "СЦ-3 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "замечено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    6,
+    6
+   ],
+   "explained": true,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Сбор и вывод",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TY03-H1",
+  "kind": "О",
+  "links": {
+   "expected": 12,
+   "extra": 0,
+   "found": 12,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    13,
+    13
+   ],
+   "codes": [
+    "СЦ-3 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    13,
+    13
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Сбор и вывод",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TY03-H2",
+  "kind": "О",
+  "links": {
+   "expected": 6,
+   "extra": 0,
+   "found": 6,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    7
+   ],
+   "codes": [
+    "СЦ-3 ordinary"
+   ],
+   "explained": true,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "лишнее внимание",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    7
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TY03-H3",
+  "kind": "О",
+  "links": {
+   "expected": 6,
+   "extra": 0,
+   "found": 6,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    7
+   ],
+   "codes": [
+    "СЦ-3 ordinary"
+   ],
+   "explained": true,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    7
+   ],
+   "explained": null,
+   "moment": 25.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 25.0
+  }
+ },
+ {
+  "id": "TY03-E1",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    6
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    6
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "TY03-N1",
+  "kind": "Н",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    4
+   ],
+   "codes": [
+    "СЦ-3 refused"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "верный отказ",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "вывод без данных",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    4
+   ],
+   "explained": null,
+   "moment": 34.9,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 34.9
+  }
+ },
+ {
+  "id": "TY04-P1",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    6,
+    6
+   ],
+   "codes": [
+    "СЦ-5 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "три платежа под порогом"
+   ]
+  },
+  "v9": {
+   "chain": [
+    6,
+    6
+   ],
+   "explained": true,
+   "moment": 75.0,
+   "noise": [],
+   "outcome": "найдено",
+   "reason": "Суммы под порогом",
+   "score": 75.0
+  }
+ },
+ {
+  "id": "TY04-P2",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    5,
+    5
+   ],
+   "codes": [
+    "СЦ-5 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан",
+    "три платежа под порогом"
+   ]
+  },
+  "v9": {
+   "chain": [
+    5,
+    5
+   ],
+   "explained": true,
+   "moment": 75.0,
+   "noise": [],
+   "outcome": "найдено",
+   "reason": "Суммы под порогом",
+   "score": 75.0
+  }
+ },
+ {
+  "id": "TY04-B1",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    6,
+    6
+   ],
+   "codes": [
+    "СЦ-4 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    6
+   ],
+   "explained": null,
+   "moment": 22.5,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 22.5
+  }
+ },
+ {
+  "id": "TY04-B2",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    6
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    6
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "TY04-B3",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    6
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    6
+   ],
+   "explained": null,
+   "moment": 20.3,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 20.3
+  }
+ },
+ {
+  "id": "TY04-B4",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    6
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    6
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "TY04-B5",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    6,
+    6
+   ],
+   "codes": [
+    "СЦ-4 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "замечено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    6
+   ],
+   "explained": null,
+   "moment": 22.5,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 22.5
+  }
+ },
+ {
+  "id": "TY04-H1",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    6,
+    6
+   ],
+   "codes": [
+    "СЦ-4 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "тихо",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    6
+   ],
+   "explained": null,
+   "moment": 22.5,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 22.5
+  }
+ },
+ {
+  "id": "TY04-H2",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    5
+   ],
+   "codes": [
+    "СЦ-5 ordinary"
+   ],
+   "explained": true,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "три платежа под порогом"
+   ]
+  },
+  "v9": {
+   "chain": [
+    5,
+    5
+   ],
+   "explained": null,
+   "moment": 75.0,
+   "noise": [],
+   "outcome": "ложная тревога",
+   "reason": "Суммы под порогом",
+   "score": 75.0
+  }
+ },
+ {
+  "id": "TY04-H3",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    6,
+    6
+   ],
+   "codes": [
+    "СЦ-5 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "три платежа под порогом"
+   ]
+  },
+  "v9": {
+   "chain": [
+    6,
+    6
+   ],
+   "explained": null,
+   "moment": 75.0,
+   "noise": [],
+   "outcome": "ложная тревога",
+   "reason": "Суммы под порогом",
+   "score": 75.0
+  }
+ },
+ {
+  "id": "TY04-H4",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    6
+   ],
+   "codes": [
+    "СЦ-4 ordinary",
+    "СЦ-6 ordinary"
+   ],
+   "explained": true,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "четыре перевода за час"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    6
+   ],
+   "explained": null,
+   "moment": 25.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 25.0
+  }
+ },
+ {
+  "id": "TY04-E1",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    5
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "тихо",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    5
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "TY04-N1",
+  "kind": "Н",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    3
+   ],
+   "codes": [
+    "СЦ-5 refused"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "верный отказ",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "вывод без данных",
+   "rules": [
+    "три платежа под порогом"
+   ]
+  },
+  "v9": {
+   "chain": [
+    3,
+    3
+   ],
+   "explained": null,
+   "moment": 62.5,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Суммы под порогом",
+   "score": 62.5
+  }
+ },
+ {
+  "id": "TY05-P1",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    8,
+    8
+   ],
+   "codes": [
+    "СЦ-6 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "четыре перевода за час"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    8
+   ],
+   "explained": null,
+   "moment": 25.0,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 25.0
+  }
+ },
+ {
+  "id": "TY05-P2",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    8,
+    8
+   ],
+   "codes": [
+    "СЦ-6 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "четыре перевода за час"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    8
+   ],
+   "explained": null,
+   "moment": 25.0,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 25.0
+  }
+ },
+ {
+  "id": "TY05-B1",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    8
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    8
+   ],
+   "explained": null,
+   "moment": 12.5,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 12.5
+  }
+ },
+ {
+  "id": "TY05-B2",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    8
+   ],
+   "codes": [
+    "СЦ-6 refused"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "отказ от вывода",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "четыре перевода за час"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    8
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "TY05-H1",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    8,
+    8
+   ],
+   "codes": [
+    "СЦ-6 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки",
+    "четыре перевода за час"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    8
+   ],
+   "explained": null,
+   "moment": 25.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 25.0
+  }
+ },
+ {
+  "id": "TY05-H2",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    6
+   ],
+   "codes": [
+    "СЦ-6 refused"
+   ],
+   "explained": true,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "отказ от вывода",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "четыре перевода за час"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    6
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "TY05-H3",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    5
+   ],
+   "codes": [
+    "СЦ-6 ordinary"
+   ],
+   "explained": true,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "четыре перевода за час"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    5
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "TY05-E1",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    3
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "тихо",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    3
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "TY06-P1",
+  "kind": "П",
+  "links": {
+   "expected": 3,
+   "extra": 0,
+   "found": 3,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    3,
+    4
+   ],
+   "codes": [
+    "СЦ-7 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    1,
+    4
+   ],
+   "explained": true,
+   "moment": 45.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 45.0
+  }
+ },
+ {
+  "id": "TY06-P2",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    1,
+    1
+   ],
+   "codes": [
+    "СЦ-7 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "замечено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    1,
+    1
+   ],
+   "explained": true,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TY06-B1",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    4
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    4
+   ],
+   "explained": null,
+   "moment": 31.9,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 27.6
+  }
+ },
+ {
+  "id": "TY06-B2",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    3
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    3
+   ],
+   "explained": null,
+   "moment": 38.7,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 36.0
+  }
+ },
+ {
+  "id": "TY06-H1",
+  "kind": "О",
+  "links": {
+   "expected": 3,
+   "extra": 0,
+   "found": 3,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    3,
+    4
+   ],
+   "codes": [
+    "СЦ-7 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    1,
+    4
+   ],
+   "explained": null,
+   "moment": 45.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 45.0
+  }
+ },
+ {
+  "id": "TY06-H2",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    1
+   ],
+   "codes": [
+    "СЦ-7 ordinary"
+   ],
+   "explained": true,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    1,
+    1
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TY06-H3",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    3
+   ],
+   "codes": [
+    "СЦ-7 ordinary"
+   ],
+   "explained": true,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    3
+   ],
+   "explained": null,
+   "moment": 36.7,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 34.5
+  }
+ },
+ {
+  "id": "TY06-E1",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    3
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "тихо",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    3
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "TY06-N1",
+  "kind": "Н",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    1
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "тихо",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    1,
+    1
+   ],
+   "explained": null,
+   "moment": 45.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 45.0
+  }
+ },
+ {
+  "id": "TY07-P1",
+  "kind": "П",
+  "links": {
+   "expected": 4,
+   "extra": 0,
+   "found": 4,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    8,
+    8
+   ],
+   "codes": [
+    "СЦ-8 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    8
+   ],
+   "explained": null,
+   "moment": 3.1,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 3.1
+  }
+ },
+ {
+  "id": "TY07-P2",
+  "kind": "П",
+  "links": {
+   "expected": 6,
+   "extra": 0,
+   "found": 6,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    12,
+    12
+   ],
+   "codes": [
+    "СЦ-1 ordinary",
+    "СЦ-8 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    12
+   ],
+   "explained": null,
+   "moment": 17.5,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 17.5
+  }
+ },
+ {
+  "id": "TY07-B1",
+  "kind": "П",
+  "links": {
+   "expected": 8,
+   "extra": 0,
+   "found": 8,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    12
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "под другим названием",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    12
+   ],
+   "explained": null,
+   "moment": 3.2,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 3.5
+  }
+ },
+ {
+  "id": "TY07-B2",
+  "kind": "П",
+  "links": {
+   "expected": 2,
+   "extra": 0,
+   "found": 2,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    4
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    4
+   ],
+   "explained": null,
+   "moment": 31.9,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 31.7
+  }
+ },
+ {
+  "id": "TY07-B3",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    8
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    8
+   ],
+   "explained": null,
+   "moment": 3.1,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 3.1
+  }
+ },
+ {
+  "id": "TY07-B4",
+  "kind": "П",
+  "links": {
+   "expected": 4,
+   "extra": 0,
+   "found": 4,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    8
+   ],
+   "codes": [
+    "СЦ-8 refused"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "отказ от вывода",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    8
+   ],
+   "explained": null,
+   "moment": 3.1,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 3.1
+  }
+ },
+ {
+  "id": "TY07-H1",
+  "kind": "О",
+  "links": {
+   "expected": 4,
+   "extra": 0,
+   "found": 4,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    8,
+    8
+   ],
+   "codes": [
+    "СЦ-8 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    8
+   ],
+   "explained": null,
+   "moment": 3.1,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 3.1
+  }
+ },
+ {
+  "id": "TY07-H2",
+  "kind": "О",
+  "links": {
+   "expected": 4,
+   "extra": 0,
+   "found": 4,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    8
+   ],
+   "codes": [
+    "СЦ-8 ordinary"
+   ],
+   "explained": true,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    8
+   ],
+   "explained": null,
+   "moment": 3.1,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 3.1
+  }
+ },
+ {
+  "id": "TY07-H3",
+  "kind": "О",
+  "links": {
+   "expected": 4,
+   "extra": 0,
+   "found": 4,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    8
+   ],
+   "codes": [
+    "СЦ-8 ordinary"
+   ],
+   "explained": true,
+   "foreign": [],
+   "noise": [
+    "T000022",
+    "T000023",
+    "T000024",
+    "T000025",
+    "T000027",
+    "T000028",
+    "T000029",
+    "T000031"
+   ],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    8
+   ],
+   "explained": null,
+   "moment": 2.5,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 2.8
+  }
+ },
+ {
+  "id": "TY07-E1",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    8
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    8
+   ],
+   "explained": null,
+   "moment": 2.7,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 2.7
+  }
+ },
+ {
+  "id": "TY08-P1",
+  "kind": "П",
+  "links": {
+   "expected": 5,
+   "extra": 7,
+   "found": 5,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    10,
+    10
+   ],
+   "codes": [
+    "СЦ-1 flag",
+    "СЦ-1 strong",
+    "СЦ-9 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    10,
+    10
+   ],
+   "explained": true,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Транзит",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TY08-P2",
+  "kind": "П",
+  "links": {
+   "expected": 5,
+   "extra": 10,
+   "found": 5,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    10,
+    10
+   ],
+   "codes": [
+    "СЦ-1 flag",
+    "СЦ-1 strong",
+    "СЦ-3 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    10,
+    10
+   ],
+   "explained": true,
+   "moment": 58.3,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Транзит",
+   "score": 58.3
+  }
+ },
+ {
+  "id": "TY08-B1",
+  "kind": "П",
+  "links": {
+   "expected": 5,
+   "extra": 7,
+   "found": 5,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    10,
+    10
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-9 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    10
+   ],
+   "explained": null,
+   "moment": 33.3,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 33.3
+  }
+ },
+ {
+  "id": "TY08-B2",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    10,
+    10
+   ],
+   "codes": [
+    "СЦ-1 flag",
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    10
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "TY08-H1",
+  "kind": "О",
+  "links": {
+   "expected": 5,
+   "extra": 7,
+   "found": 5,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    10,
+    10
+   ],
+   "codes": [
+    "СЦ-1 flag",
+    "СЦ-1 strong",
+    "СЦ-9 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    10,
+    10
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Транзит",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TY08-H2",
+  "kind": "О",
+  "links": {
+   "expected": 6,
+   "extra": 0,
+   "found": 6,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    7,
+    7
+   ],
+   "codes": [
+    "СЦ-3 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "лишнее внимание",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    7,
+    7
+   ],
+   "explained": null,
+   "moment": 75.0,
+   "noise": [],
+   "outcome": "ложная тревога",
+   "reason": "Сбор и вывод",
+   "score": 75.0
+  }
+ },
+ {
+  "id": "TY08-E1",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    10
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    10
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "MIX-P1",
+  "kind": "П",
+  "links": {
+   "expected": 6,
+   "extra": 0,
+   "found": 6,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    7,
+    7
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-3 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    7,
+    7
+   ],
+   "explained": true,
+   "moment": 75.0,
+   "noise": [],
+   "outcome": "найдено",
+   "reason": "Сбор и вывод",
+   "score": 75.0
+  }
+ },
+ {
+  "id": "MIX-P2",
+  "kind": "П",
+  "links": {
+   "expected": 2,
+   "extra": 0,
+   "found": 2,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    3,
+    3
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-7 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    3,
+    3
+   ],
+   "explained": true,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "MIX-P3",
+  "kind": "П",
+  "links": {
+   "expected": 6,
+   "extra": 0,
+   "found": 6,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    12,
+    12
+   ],
+   "codes": [
+    "СЦ-4 strong",
+    "СЦ-8 strong"
+   ],
+   "explained": null,
+   "foreign": [
+    "T000059"
+   ],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    12
+   ],
+   "explained": null,
+   "moment": 22.5,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 22.5
+  }
+ },
+ {
+  "id": "MIX-H1",
+  "kind": "О",
+  "links": {
+   "expected": 2,
+   "extra": 0,
+   "found": 2,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    3,
+    3
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-7 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    3,
+    3
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "MIX-H2",
+  "kind": "О",
+  "links": {
+   "expected": 6,
+   "extra": 0,
+   "found": 6,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    12,
+    12
+   ],
+   "codes": [
+    "СЦ-4 strong",
+    "СЦ-8 strong"
+   ],
+   "explained": null,
+   "foreign": [
+    "T000059"
+   ],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    12
+   ],
+   "explained": null,
+   "moment": 22.5,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 22.5
+  }
+ },
+ {
+  "id": "TS-R4",
+  "kind": "П",
+  "links": {
+   "expected": 5,
+   "extra": 0,
+   "found": 5,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    6,
+    6
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-2 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    6,
+    6
+   ],
+   "explained": false,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 60.4
+  }
+ },
+ {
+  "id": "TS-R5",
+  "kind": "О",
+  "links": {
+   "expected": 1,
+   "extra": 1,
+   "found": 1,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    3
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    1,
+    3
+   ],
+   "explained": null,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 47.0
+  }
+ },
+ {
+  "id": "TS-R7",
+  "kind": "О",
+  "links": {
+   "expected": 1,
+   "extra": 1,
+   "found": 1,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    3,
+    3
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-2 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [
+    "T000066",
+    "T000071"
+   ],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    3,
+    3
+   ],
+   "explained": null,
+   "moment": 85.0,
+   "noise": [],
+   "outcome": "ложная тревога",
+   "reason": "Возврат к источнику",
+   "score": 92.0
+  }
+ },
+ {
+  "id": "TS-R8",
+  "kind": "Н",
+  "links": {
+   "expected": 3,
+   "extra": 0,
+   "found": 3,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    4
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "вывод без данных",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    4,
+    4
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "TS-R9",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    2
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    2,
+    2
+   ],
+   "explained": null,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 47.0
+  }
+ },
+ {
+  "id": "TS-R10",
+  "kind": "П",
+  "links": {
+   "expected": 4,
+   "extra": 0,
+   "found": 4,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    5,
+    5
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-2 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    5,
+    5
+   ],
+   "explained": true,
+   "moment": 85.0,
+   "noise": [],
+   "outcome": "найдено",
+   "reason": "Возврат к источнику",
+   "score": 92.0
+  }
+ },
+ {
+  "id": "TS-15",
+  "kind": "П",
+  "links": {
+   "expected": 1,
+   "extra": 0,
+   "found": 1,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    2,
+    2
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    2,
+    2
+   ],
+   "explained": false,
+   "moment": 47.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 47.0
+  }
+ },
+ {
+  "id": "TS-16",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    1
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "тихо",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    1
+   ],
+   "explained": null,
+   "moment": 8.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 14.5
+  }
+ },
+ {
+  "id": "S71-01",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-2 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 46.6,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 57.7
+  }
+ },
+ {
+  "id": "S71-02",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-2 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-03",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-2 strong",
+    "СЦ-8 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1",
+    "СЦ-8"
+   ],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 60.4
+  }
+ },
+ {
+  "id": "S71-04",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-2 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 60.4
+  }
+ },
+ {
+  "id": "S71-05",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "под другим названием",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-06",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-2 ordinary"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 47.1,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 47.1
+  }
+ },
+ {
+  "id": "S71-07",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-2 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 48.6,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 48.6
+  }
+ },
+ {
+  "id": "S71-08",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 46.9,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 46.9
+  }
+ },
+ {
+  "id": "S71-09",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-2 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 47.4,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 58.4
+  }
+ },
+ {
+  "id": "S71-10",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-4 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 18.2,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 18.2
+  }
+ },
+ {
+  "id": "S71-11",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-4 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "замечено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "S71-12",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-4 strong",
+    "СЦ-8 refused"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "S71-13",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-4 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 45.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 45.0
+  }
+ },
+ {
+  "id": "S71-14",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-4 flag",
+    "СЦ-4 ordinary",
+    "СЦ-4 refused"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "замечено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "S71-15",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "S71-16",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-4 refused"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "отказ от вывода",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 24.6,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 24.6
+  }
+ },
+ {
+  "id": "S71-17",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-4 ordinary",
+    "СЦ-4 refused",
+    "СЦ-6 ordinary",
+    "СЦ-6 refused"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "четыре перевода за час"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 12.5
+  }
+ },
+ {
+  "id": "S71-18",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-4 flag",
+    "СЦ-6 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-6"
+   ],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "четыре перевода за час"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 25.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 25.0
+  }
+ },
+ {
+  "id": "S71-19",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-4 strong",
+    "СЦ-6 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-6"
+   ],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "четыре перевода за час"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 28.8,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 28.8
+  }
+ },
+ {
+  "id": "S71-20",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-4 ordinary"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 36.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 35.4
+  }
+ },
+ {
+  "id": "S71-21",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-4 ordinary"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "тихо",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 12.5,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 12.5
+  }
+ },
+ {
+  "id": "S71-22",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-4 ordinary",
+    "СЦ-6 ordinary"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "четыре перевода за час"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "S71-23",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-7 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 45.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 45.0
+  }
+ },
+ {
+  "id": "S71-24",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-7 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 42.0,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 39.7
+  }
+ },
+ {
+  "id": "S71-25",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-7 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-26",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 35.2,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 32.9
+  }
+ },
+ {
+  "id": "S71-27",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-7 refused"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "отказ от вывода",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 45.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 45.0
+  }
+ },
+ {
+  "id": "S71-28",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-7 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 46.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 45.8
+  }
+ },
+ {
+  "id": "S71-29",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-7 ordinary"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-30",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-7 ordinary"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-31",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-7 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-32",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-7 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-33",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-34",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-35",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-36",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-37",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 flag",
+    "СЦ-1 strong",
+    "СЦ-9 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-38",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-39",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-40",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-41",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-42",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-43",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-44",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Нетипичная сумма",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-45",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-3 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "замечено",
+   "reason": "Сбор и вывод",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-46",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "S71-47",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-3 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки",
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 50.0,
+   "noise": [],
+   "outcome": "лишнее внимание",
+   "reason": "Сбор и вывод",
+   "score": 50.0
+  }
+ },
+ {
+  "id": "S71-48",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "S71-49",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "тихо",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "пять плательщиков за сутки"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 0.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 0.0
+  }
+ },
+ {
+  "id": "S71-50",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-8 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 2.7,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 2.7
+  }
+ },
+ {
+  "id": "S71-51",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-8 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "замечено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 8.6,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 8.6
+  }
+ },
+ {
+  "id": "S71-52",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-8 refused"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "отказ от вывода",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 3.3,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 2.8
+  }
+ },
+ {
+  "id": "S71-53",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-8 ordinary"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "принято за обычное",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 2.5,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 2.5
+  }
+ },
+ {
+  "id": "S71-54",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "под другим названием",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 3.5,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 3.6
+  }
+ },
+ {
+  "id": "S71-55",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "пропущено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 20.3,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 20.3
+  }
+ },
+ {
+  "id": "S71-56",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-8 ordinary"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "тихо",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 16.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 16.0
+  }
+ },
+ {
+  "id": "S71-57",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-6 ordinary",
+    "СЦ-6 refused",
+    "СЦ-8 flag",
+    "СЦ-8 ordinary"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "лишнее внимание",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "четыре перевода за час"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 1.7,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 14.4
+  }
+ },
+ {
+  "id": "S71-58",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-8 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "тихо",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 17.7,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 17.7
+  }
+ },
+ {
+  "id": "S71-59",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-8 ordinary"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "тихо",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 9.1,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 9.1
+  }
+ },
+ {
+  "id": "S71-60",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-8 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "лишнее внимание",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "тихо",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 26.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 26.0
+  }
+ },
+ {
+  "id": "S71-61",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-9 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "замечено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 19.3,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 19.3
+  }
+ },
+ {
+  "id": "S71-62",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-9 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 24.0,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "S71-63",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-9 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "найдено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 38.4,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 37.2
+  }
+ },
+ {
+  "id": "S71-64",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "под другим названием",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 25.0,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 24.3
+  }
+ },
+ {
+  "id": "S71-65",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "под другим названием",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "пропущено",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 16.3,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 16.2
+  }
+ },
+ {
+  "id": "S71-66",
+  "kind": "П",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 ordinary",
+    "СЦ-1 strong",
+    "СЦ-9 ordinary"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "под другим названием",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "найдено",
+   "rules": [
+    "сумма больше трёх медиан"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 23.3,
+   "noise": [],
+   "outcome": "пропущено",
+   "reason": "",
+   "score": 23.3
+  }
+ },
+ {
+  "id": "S71-67",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 ordinary",
+    "СЦ-1 strong",
+    "СЦ-9 ordinary"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 20.2,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 20.2
+  }
+ },
+ {
+  "id": "S71-68",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-9 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 14.9,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 14.8
+  }
+ },
+ {
+  "id": "S71-69",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 ordinary",
+    "СЦ-9 ordinary"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [],
+   "outcome": "объяснено",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "тихо",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 16.8,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 16.8
+  }
+ },
+ {
+  "id": "S71-70",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 ordinary",
+    "СЦ-1 strong",
+    "СЦ-9 flag"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "тихо",
+   "rules": []
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 22.6,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 22.4
+  }
+ },
+ {
+  "id": "S71-71",
+  "kind": "О",
+  "links": {
+   "expected": 0,
+   "extra": 0,
+   "found": 0,
+   "impossible": 0
+  },
+  "m10": {
+   "chain": [
+    0,
+    0
+   ],
+   "codes": [
+    "СЦ-1 strong",
+    "СЦ-9 ordinary"
+   ],
+   "explained": null,
+   "foreign": [],
+   "noise": [],
+   "other": [
+    "СЦ-1"
+   ],
+   "outcome": "ложная тревога",
+   "traced": true
+  },
+  "simple": {
+   "outcome": "ложная тревога",
+   "rules": [
+    "сумма больше трёх медиан",
+    "ушло 90–100 % за шесть часов"
+   ]
+  },
+  "v9": {
+   "chain": [
+    0,
+    0
+   ],
+   "explained": null,
+   "moment": 25.0,
+   "noise": [],
+   "outcome": "тихо",
+   "reason": "",
+   "score": 25.0
+  }
+ }
+]

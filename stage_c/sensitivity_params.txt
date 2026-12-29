@@ -1,0 +1,23 @@
+база Counter({'Low': 901, 'High': 76, 'Medium': 23}) высоких ниже 80: 64 ровно 75: 63
+все веса × 0.8 {'kind': 'все веса', 'name': 'все', 'change': '×0.8', 'low': 906, 'medium': 87, 'high': 7, 'level_changed': 74, 'max_score_change': 17.0, 'changed_scores': 133}
+все веса × 0.9 {'kind': 'все веса', 'name': 'все', 'change': '×0.9', 'low': 903, 'medium': 84, 'high': 13, 'level_changed': 65, 'max_score_change': 8.5, 'changed_scores': 133}
+все веса × 0.95 {'kind': 'все веса', 'name': 'все', 'change': '×0.95', 'low': 902, 'medium': 22, 'high': 76, 'level_changed': 1, 'max_score_change': 4.25, 'changed_scores': 133}
+все веса × 1.05 {'kind': 'все веса', 'name': 'все', 'change': '×1.05', 'low': 901, 'medium': 23, 'high': 76, 'level_changed': 0, 'max_score_change': 4.25, 'changed_scores': 133}
+все веса × 1.1 {'kind': 'все веса', 'name': 'все', 'change': '×1.1', 'low': 900, 'medium': 24, 'high': 76, 'level_changed': 1, 'max_score_change': 8.5, 'changed_scores': 133}
+все веса × 1.2 {'kind': 'все веса', 'name': 'все', 'change': '×1.2', 'low': 900, 'medium': 22, 'high': 78, 'level_changed': 3, 'max_score_change': 15.0, 'changed_scores': 133}
+   transit_hi 0.6 L/M/H 901 47 52 сменили уровень 24 макс. сдвиг 15.0
+   transit_hi 0.675 L/M/H 901 46 53 сменили уровень 23 макс. сдвиг 7.5
+   ring_hi 0.68 L/M/H 901 28 71 сменили уровень 5 макс. сдвиг 17.0
+   collect_hi 0.6 L/M/H 901 47 52 сменили уровень 24 макс. сдвиг 15.0
+   collect_hi 0.675 L/M/H 901 47 52 сменили уровень 24 макс. сдвиг 7.5
+   series_hi 0.9 L/M/H 901 22 77 сменили уровень 1 макс. сдвиг 9.38
+   threshold_hi 0.6 L/M/H 901 39 60 сменили уровень 16 макс. сдвиг 15.0
+   threshold_hi 0.675 L/M/H 901 39 60 сменили уровень 16 макс. сдвиг 7.5
+   amount_hi 0.4 L/M/H 905 19 76 сменили уровень 4 макс. сдвиг 10.0
+   amount_hi 0.45 L/M/H 903 21 76 сменили уровень 2 макс. сдвиг 5.0
+   amount_hi 0.55 L/M/H 900 24 76 сменили уровень 1 макс. сдвиг 5.0
+   amount_hi 0.6 L/M/H 900 24 76 сменили уровень 1 макс. сдвиг 10.0
+   large1 4e+05 L/M/H 894 30 76 сменили уровень 7 макс. сдвиг 17.64
+   ratio 2.4 L/M/H 900 24 76 сменили уровень 1 макс. сдвиг 4.85
+   ratio 3.3 L/M/H 902 22 76 сменили уровень 1 макс. сдвиг 2.07
+   ratio 3.6 L/M/H 903 21 76 сменили уровень 2 макс. сдвиг 3.96

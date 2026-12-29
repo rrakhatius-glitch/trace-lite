@@ -1,0 +1,532 @@
+[
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [
+   "unusual_amount"
+  ],
+  "fix": 1,
+  "got": "flag",
+  "id": "F1-P1",
+  "kind": "П",
+  "moment": "flag",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [
+   "unusual_amount"
+  ],
+  "fix": 1,
+  "got": "flag",
+  "id": "F1-P2",
+  "kind": "П",
+  "moment": "flag",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [],
+  "fix": 1,
+  "got": "flag",
+  "id": "F1-P3",
+  "kind": "П",
+  "moment": "flag",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [
+   "quicker_than_usual",
+   "unusual_amount"
+  ],
+  "fix": 1,
+  "got": "strong",
+  "id": "F1-P4",
+  "kind": "П",
+  "moment": "strong",
+  "other": [],
+  "strength": true
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [
+   "unusual_amount"
+  ],
+  "fix": 1,
+  "got": "ordinary",
+  "id": "F1-O1",
+  "kind": "О",
+  "moment": "ordinary",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": null,
+  "facts": [],
+  "fix": 1,
+  "got": "silent",
+  "id": "F1-O2",
+  "kind": "О",
+  "moment": "silent",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": null,
+  "facts": [],
+  "fix": 1,
+  "got": "silent",
+  "id": "F1-O3",
+  "kind": "О",
+  "moment": "silent",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [],
+  "fix": 1,
+  "got": "ordinary",
+  "id": "F1-O4",
+  "kind": "О",
+  "moment": "ordinary",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [],
+  "fix": 1,
+  "got": "refused",
+  "id": "F1-N1",
+  "kind": "Н",
+  "moment": "refused",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [],
+  "fix": 1,
+  "got": "refused",
+  "id": "F1-N2",
+  "kind": "Н",
+  "moment": "refused",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": false,
+  "detect_moment": null,
+  "explained": false,
+  "facts": [],
+  "fix": 1,
+  "got": "silent",
+  "id": "F1-B1",
+  "kind": "П",
+  "moment": "silent",
+  "other": [
+   "СЦ-4 strong"
+  ],
+  "strength": null
+ },
+ {
+  "detect": false,
+  "detect_moment": null,
+  "explained": false,
+  "facts": [],
+  "fix": 1,
+  "got": "silent",
+  "id": "F1-B2",
+  "kind": "П",
+  "moment": "silent",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [
+   "quicker_than_usual",
+   "unusual_amount"
+  ],
+  "fix": 2,
+  "got": "strong",
+  "id": "F2-P1",
+  "kind": "П",
+  "moment": "strong",
+  "other": [],
+  "strength": true
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": null,
+  "facts": [
+   "most_forwarded",
+   "unusual_amount"
+  ],
+  "fix": 2,
+  "got": "strong",
+  "id": "F2-P2",
+  "kind": "П",
+  "moment": "strong",
+  "other": [],
+  "strength": true
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [
+   "quicker_than_usual",
+   "unusual_amount"
+  ],
+  "fix": 2,
+  "got": "strong",
+  "id": "F2-P3",
+  "kind": "П",
+  "moment": "strong",
+  "other": [],
+  "strength": true
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": null,
+  "facts": [
+   "unusual_amount"
+  ],
+  "fix": 2,
+  "got": "flag",
+  "id": "F2-O1",
+  "kind": "О",
+  "moment": "flag",
+  "other": [],
+  "strength": true
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": null,
+  "facts": [
+   "most_forwarded"
+  ],
+  "fix": 2,
+  "got": "flag",
+  "id": "F2-O2",
+  "kind": "О",
+  "moment": "flag",
+  "other": [
+   "СЦ-9 strong"
+  ],
+  "strength": true
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": null,
+  "facts": [
+   "unusual_amount"
+  ],
+  "fix": 2,
+  "got": "flag",
+  "id": "F2-O3",
+  "kind": "О",
+  "moment": "flag",
+  "other": [],
+  "strength": true
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [],
+  "fix": 2,
+  "got": "flag",
+  "id": "F2-B1",
+  "kind": "Н",
+  "moment": "flag",
+  "other": [],
+  "strength": true
+ },
+ {
+  "detect": true,
+  "detect_moment": true,
+  "explained": true,
+  "facts": [
+   "unusual_amount"
+  ],
+  "fix": 3,
+  "got": "ordinary",
+  "id": "F3-O1",
+  "kind": "О",
+  "moment": "flag",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": false,
+  "detect_moment": true,
+  "explained": false,
+  "facts": [
+   "fast_circle",
+   "little_foreign",
+   "new_intermediaries"
+  ],
+  "fix": 3,
+  "got": "flag",
+  "id": "F3-O2",
+  "kind": "О",
+  "moment": "strong",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": true,
+  "explained": true,
+  "facts": [
+   "new_payees"
+  ],
+  "fix": 3,
+  "got": "ordinary",
+  "id": "F3-O3",
+  "kind": "О",
+  "moment": "flag",
+  "other": [
+   "СЦ-6 flag"
+  ],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": true,
+  "explained": true,
+  "facts": [
+   "no_such_before"
+  ],
+  "fix": 3,
+  "got": "ordinary",
+  "id": "F3-O4",
+  "kind": "О",
+  "moment": "flag",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": true,
+  "explained": true,
+  "facts": [
+   "equal_retention",
+   "new_intermediaries",
+   "synchronous"
+  ],
+  "fix": 3,
+  "got": "ordinary",
+  "id": "F3-O5",
+  "kind": "О",
+  "moment": "strong",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": true,
+  "explained": true,
+  "facts": [
+   "many_payers",
+   "new_payee"
+  ],
+  "fix": 3,
+  "got": "ordinary",
+  "id": "F3-O6",
+  "kind": "О",
+  "moment": "strong",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": true,
+  "explained": null,
+  "facts": [
+   "unusual_amount"
+  ],
+  "fix": 3,
+  "got": "flag",
+  "id": "F3-P1",
+  "kind": "П",
+  "moment": "flag",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": true,
+  "explained": null,
+  "facts": [
+   "unusual_amount"
+  ],
+  "fix": 3,
+  "got": "flag",
+  "id": "F3-P2",
+  "kind": "П",
+  "moment": "flag",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": true,
+  "explained": null,
+  "facts": [
+   "equal_retention",
+   "new_intermediaries",
+   "synchronous"
+  ],
+  "fix": 3,
+  "got": "strong",
+  "id": "F3-P3",
+  "kind": "П",
+  "moment": "strong",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": true,
+  "explained": true,
+  "facts": [
+   "unusual_amount"
+  ],
+  "fix": 3,
+  "got": "ordinary",
+  "id": "F3-B1",
+  "kind": "Н",
+  "moment": "flag",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [
+   "no_such_before",
+   "single_funding"
+  ],
+  "fix": 4,
+  "got": "ordinary",
+  "id": "F4-O1",
+  "kind": "О",
+  "moment": "ordinary",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [
+   "no_such_before",
+   "single_funding"
+  ],
+  "fix": 4,
+  "got": "ordinary",
+  "id": "F4-O2",
+  "kind": "О",
+  "moment": "ordinary",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [
+   "no_such_before",
+   "single_funding"
+  ],
+  "fix": 4,
+  "got": "strong",
+  "id": "F4-P1",
+  "kind": "П",
+  "moment": "strong",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [
+   "no_such_before",
+   "single_funding"
+  ],
+  "fix": 4,
+  "got": "strong",
+  "id": "F4-P2",
+  "kind": "П",
+  "moment": "strong",
+  "other": [],
+  "strength": true
+ },
+ {
+  "detect": true,
+  "detect_moment": null,
+  "explained": true,
+  "facts": [
+   "no_such_before",
+   "single_funding"
+  ],
+  "fix": 4,
+  "got": "strong",
+  "id": "F4-P3",
+  "kind": "П",
+  "moment": "strong",
+  "other": [],
+  "strength": null
+ },
+ {
+  "detect": true,
+  "detect_moment": true,
+  "explained": true,
+  "facts": [
+   "no_such_before",
+   "single_funding"
+  ],
+  "fix": 4,
+  "got": "ordinary",
+  "id": "F4-B1",
+  "kind": "Н",
+  "moment": "strong",
+  "other": [],
+  "strength": null
+ }
+]
