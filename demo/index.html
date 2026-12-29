@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRACE Lite</title>
+<meta name="description" content="Анализ банковских операций, связей между счетами и ведение расследований">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/ibm-plex-sans-cyrillic-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="type.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#page">К содержанию</a>
+<aside class="side-nav">
+  <a class="brand" href="#/" aria-label="TRACE Lite, обзор"><svg viewBox="0 0 34 24" aria-hidden="true"><path class="r" d="M1 4h32M1 12h32M1 20h32"/><path class="m" d="M5 4l8 16M14 20l8-8M22 12l7-8"/></svg><span><b>TRACE Lite</b><small>Анализ операций и расследования</small></span></a>
+  <nav id="nav" aria-label="Разделы"></nav>
+  <div class="source" id="source"></div>
+</aside>
+<header class="bar">
+  <div class="trail" id="trail" aria-label="Путь расследования"></div>
+  <div class="find"><label class="sr" for="find">Найти счёт или операцию</label><input id="find" type="search" autocomplete="off" placeholder="Найти счёт или операцию" role="combobox" aria-expanded="false" aria-controls="found"><ul id="found" role="listbox" hidden></ul></div>
+  <button class="plain" id="ask" aria-expanded="false" aria-controls="helper">Помощник</button>
+</header>
+<main id="page" tabindex="-1"></main>
+<aside id="helper" aria-label="Помощник расследования" hidden></aside>
+<div id="tip" role="status" hidden></div>
+<noscript>Для работы нужен JavaScript.</noscript>
+<script src="engine.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
