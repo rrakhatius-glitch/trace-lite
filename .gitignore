@@ -22,9 +22,19 @@ workspace/
 /TRACE_Lite_Stage_0-4.md
 /work_copy_fixes/
 /review_m16/
-/audit/
-/releases/
-/research/
+/audit/*
+!/audit/independent/
+/releases/*
+!/releases/*.csv
+!/releases/SHA256SUMS.txt
+/research/*
+!/research/FINAL_SYSTEM_DESIGN/
+/research/FINAL_SYSTEM_DESIGN/*
+!/research/FINAL_SYSTEM_DESIGN/reproducibility/
+/research/FINAL_SYSTEM_DESIGN/reproducibility/*
+!/research/FINAL_SYSTEM_DESIGN/reproducibility/scripts/
+/research/FINAL_SYSTEM_DESIGN/reproducibility/scripts/*
+!/research/FINAL_SYSTEM_DESIGN/reproducibility/scripts/bad_cases.py
 /candidate_v9/
 
 # ролик: кадры и записи автора
